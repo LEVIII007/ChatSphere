@@ -20,7 +20,6 @@ env/
 
 # IDE
 .idea/
-.vscode/
 
 # Compiled files
 *.pyc
@@ -34,3 +33,5 @@ env/
 # OS generated files
 .DS_Store
 Thumbs.db
+config.bat
+node_modules
